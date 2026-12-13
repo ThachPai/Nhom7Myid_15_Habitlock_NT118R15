@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#0F1117"
+    android:padding="28dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🔒"
+        android:textSize="50sp"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="HABITLOCK · CHẾ ĐỘ PHẠT KỶ LUẬT"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="@color/danger_red"
+        android:layout_marginTop="14dp"
+        android:letterSpacing="0.1"/>
+
+    <TextView
+        android:id="@+id/tvPenaltyTimer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="15:00"
+        android:textSize="68sp"
+        android:textStyle="bold"
+        android:textColor="@color/danger_red"
+        android:layout_marginTop="12dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="THỜI GIAN KHÓA CÒN LẠI"
+        android:textSize="11sp"
+        android:textColor="#9CA3AF"
+        android:layout_marginTop="4dp"
+        android:letterSpacing="0.1"/>
+
+    <View
+        android:layout_width="48dp"
+        android:layout_height="2dp"
+        android:background="@color/danger_red"
+        android:layout_marginVertical="20dp"/>
+
+    <TextView
+        android:id="@+id/tvLockedHabitTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ỨNG DỤNG ĐÃ BỊ KHÓA"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/tvLockedReason"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bạn đã bỏ lỡ hạn chót thói quen. Kỷ luật tạo nên tự do! Hãy hoàn thành thói quen để mở khóa sớm."
+        android:textSize="14sp"
+        android:textColor="#FCA5A5"
+        android:gravity="center"
+        android:layout_marginTop="12dp"
+        android:lineSpacingExtra="4dp"/>
+
+    <Button
+        android:id="@+id/btnUnlockWithProof"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="28dp"
+        android:text="✓ Hoàn thành thói quen để mở khóa sớm"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:background="@drawable/bg_gradient_button"
+        app:backgroundTint="@null"/>
+
+</LinearLayout>

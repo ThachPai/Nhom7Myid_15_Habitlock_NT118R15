@@ -1,0 +1,16 @@
+# Secrets & local configs
+.env
+local.properties
+
+# Android / Gradle build outputs
+.gradle/
+.idea/
+build/
+app/build/
+*.iml
+
+# Node.js
+node_modules/
+*.db-journal
+*.db-wal
+*.db-shm

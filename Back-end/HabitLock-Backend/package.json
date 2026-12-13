@@ -1,0 +1,27 @@
+{
+  "name": "habitlock-backend",
+  "version": "2.0.0",
+  "description": "HabitLock REST API backend with Auth, Gmail OTP reset, Grit-style Habit tracking, Recovery, Blueprint, and AI Proof Verification",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test_smoke.js"
+  },
+  "keywords": [
+    "habit-tracker",
+    "habitlock",
+    "express",
+    "sqlite"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.9",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "nodemailer": "^6.9.16"
+  }
+}
